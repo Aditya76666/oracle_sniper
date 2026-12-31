@@ -12,6 +12,8 @@ details. After success the workflow **disables itself**.
 - No PC or server has to stay on
 - Safe in a public repo: no OCIDs, IPs, emails or keys are ever printed to the logs
 
+**Got your server already?** [Run your own AI chat on it](#got-your-server-put-it-to-work), free and without a GPU.
+
 ---
 
 ## How it works
@@ -98,6 +100,19 @@ After that the schedule keeps it running. When you get the email, connect with:
 ssh -i oci_ssh ubuntu@<PUBLIC_IP>
 ```
 (Oracle Linux images use the user `opc` instead of `ubuntu`.)
+
+### Got your server? Put it to work
+[**MyOwnAI**](https://github.com/MuhammadAhmadRaza087/MyOwnAI) is my other open source project: a private
+AI chat, like ChatGPT but smaller, that runs on this exact free server (2 OCPU / 12 GB, no GPU).
+On the server, run:
+```bash
+git clone https://github.com/MuhammadAhmadRaza087/MyOwnAI.git myownai
+cd myownai
+bash install.sh
+```
+The installer sets up Docker, HTTPS and a first model. You also need to open ports 80 and 443 in Oracle.
+[Watch the video](https://youtu.be/ylcENJYaEjc) or
+[read the guide](https://www.ghostdevexplains.com/blog/run-your-own-ai-oracle-cloud-free-tier).
 
 ---
 

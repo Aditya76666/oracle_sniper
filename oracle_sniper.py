@@ -361,7 +361,9 @@ def run():
                 f"OCID:      {inst.id}\n\n"
                 f"Connect:   ssh -i <your-private-key> ubuntu@{ip_text}\n"
                 f"(Oracle Linux images use the user 'opc' instead of 'ubuntu'.)\n\n"
-                f"The GitHub workflow will now disable itself.\n",
+                f"The GitHub workflow will now disable itself.\n\n"
+                f"Next step: run your own private AI chat on this server (free, no GPU):\n"
+                f"https://github.com/MuhammadAhmadRaza087/MyOwnAI\n",
             )
             set_github_output("done", "true")
             return
