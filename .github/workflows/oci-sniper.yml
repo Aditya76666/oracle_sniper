@@ -22,7 +22,7 @@ concurrency:
 jobs:
   snipe:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v7
         with:
